@@ -1,0 +1,5 @@
+Dehradun 6.9 115
+Champawat 3.9 203
+Banarash 2.0 300 
+Delhi 20 400 
+Haryana 40 500 
